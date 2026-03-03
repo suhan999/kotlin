@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.c37c">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.C37C"
+        tools:replace="android:fullBackupContent"
+        tools:targetApi="31">
+
+        <activity
+            android:name=".view.SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity android:name=".view.EditProfileScreen" android:exported="false" android:label="@string/title_activity_edit_profile_screen" />
+        <activity android:name=".view.UpdateProductActivity" android:exported="false" android:label="@string/title_activity_update_product" />
+        <activity android:name=".view.AddProductActivity" android:exported="false" android:label="@string/title_activity_add_product" />
+        <activity android:name=".view.RegistrationActivity" android:exported="false" android:label="@string/title_activity_registration" />
+        <activity android:name=".view.ListViewActivity" android:exported="false" android:label="@string/title_activity_list_view" />
+        <activity android:name=".view.DashboardActivity" android:exported="false" android:label="@string/title_activity_dashboard" />
+        <activity android:name=".view.ForgetPasswordActivity" android:exported="false" android:label="@string/title_activity_login" />
+        <activity android:name=".view.LoginActivity" android:exported="false" android:label="@string/title_activity_login" />
+        <activity android:name=".view.ProfileActivity" android:exported="false" android:label="@string/title_activity_profile" />
+
+    </application>
+
+</manifest>

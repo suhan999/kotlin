@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Kee-TAB</string>
+    <string name="title_activity_edit_profile_screen">Edit Profile</string>
+    <string name="title_activity_update_product">Update Product</string>
+    <string name="title_activity_add_product">Add Product</string>
+    <string name="title_activity_registration">Registration</string>
+    <string name="title_activity_navigation">Navigation</string>
+    <string name="title_activity_list_view">List View</string>
+    <string name="title_activity_dashboard">Dashboard</string>
+    <string name="title_activity_login">Login</string>
+    <string name="title_activity_profile">Profile</string>
+</resources>
